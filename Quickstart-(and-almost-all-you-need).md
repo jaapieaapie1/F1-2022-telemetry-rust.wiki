@@ -18,8 +18,8 @@ let server = Server::new_with_address()?;
 
 // Then start your server with start.
 server.start();
-```
-<br>
+```  
+  
 ## Listen to events
 To listen to events you can create a function with the following structure:
 ```rust
@@ -31,6 +31,6 @@ fn handle_session_history(data: &PacketSessionHistory) {
 Then register your listener with the following statement:
 ```rust
 PacketSessionHistory::listen(handle_session_history);
-```
-<br>
+```  
+  
 All the different packets can be found in [the spec sheet from EA](https://answers.ea.com/t5/General-Discussion/F1-22-UDP-Specification/td-p/11551274)
