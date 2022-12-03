@@ -33,4 +33,4 @@ Then register your listener with the following statement:
 PacketSessionHistory::listen(handle_session_history);
 ```
 <br>
-All the different packets can be found in [EA\'s spec sheet](https://answers.ea.com/t5/General-Discussion/F1-22-UDP-Specification/td-p/11551274)
+All the different packets can be found in [the spec sheet from EA](https://answers.ea.com/t5/General-Discussion/F1-22-UDP-Specification/td-p/11551274)
